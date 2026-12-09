@@ -33,7 +33,7 @@ Read all the readings and perform all the exercises.
   interesting projects.
 
 
-[Reading: Rust API Guidelines: Documentation]: https://rust-lang-nursery.github.io/api-guidelines/documentation.html
+[Reading: Rust API Guidelines: Documentation]: https://rust-lang.github.io/api-guidelines/documentation.html
 [Reading: The Cargo manifest format]: https://doc.rust-lang.org/cargo/reference/manifest.html
 [Reading: Cargo environment variables]: https://doc.rust-lang.org/cargo/reference/environment-variables.html
 [The Cargo Book]: https://doc.rust-lang.org/cargo/reference/manifest.html
