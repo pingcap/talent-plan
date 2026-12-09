@@ -573,7 +573,7 @@ public items have doc comments. Then add doc comments to the types and methods
 in your library. Follow the [documentation guidelines][gdc]. Give each an
 example and make sure they pass `cargo test --doc`._
 
-[gdc]: https://rust-lang-nursery.github.io/api-guidelines/documentation.html
+[gdc]: https://rust-lang.github.io/api-guidelines/documentation.html
 
 
 ## Part 6: Ensure good style with `clippy` and `rustfmt`
@@ -664,7 +664,7 @@ arguments instead of using `clap` directly._
 - resources (whether / where to put these?)
   - https://docs.rs/clap/2.32.0/clap/
   - https://doc.rust-lang.org/cargo/reference/environment-variables.html#environment-variables-cargo
-  - https://rust-lang-nursery.github.io/api-guidelines/documentation.html#documentation
+  - https://rust-lang.github.io/api-guidelines/documentation.html#documentation
   - https://doc.rust-lang.org/std/macro.env.html
   - https://github.com/rust-lang/rust-clippy/blob/master/README.md
   - https://github.com/rust-lang/rustfmt/blob/master/README.md
